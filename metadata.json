@@ -1,0 +1,8 @@
+{
+  "name": "CPA Client Hub and Workflow Engine",
+  "description": "Next-generation interactive workspace bridging US business clients and CPAs, featuring secure document uploads, AI document ingestion analysis, advisory analytics, and a smart Client Chase template generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
